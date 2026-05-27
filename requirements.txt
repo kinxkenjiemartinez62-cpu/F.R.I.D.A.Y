@@ -1,0 +1,7 @@
+customtkinter
+openai
+SpeechRecognition
+pyttsx3
+psutil
+Pillow
+requests
